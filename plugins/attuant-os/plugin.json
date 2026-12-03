@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "attuant-os",
+  "displayName": "Attuant OS",
+  "version": "1.0.0",
+  "description": "Work with Attuant Hub boards, Finance reports, Content brands, and CX activity in Antigravity, using your existing company permissions.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List the boards I can access in my current company.",
+    "Which cost centers can I use in Finance?",
+    "Summarize our customer conversation counts in CX."
+  ],
+  "author": {
+    "name": "Attuant",
+    "url": "https://attuant.com"
+  },
+  "homepage": "https://hub.attuant.com/boards/integrations/mcp",
+  "repository": "https://github.com/attuant/attuant-os-mcp"
+}

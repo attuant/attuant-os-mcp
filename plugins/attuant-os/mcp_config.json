@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "attuant-os": {
+      "serverUrl": "https://hub.attuant.com/mcp"
+    }
+  }
+}

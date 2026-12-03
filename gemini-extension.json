@@ -1,0 +1,11 @@
+{
+  "name": "attuant-os",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to Attuant Hub using your existing company and product permissions.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "attuant-os": {
+      "httpUrl": "https://hub.attuant.com/mcp"
+    }
+  }
+}
