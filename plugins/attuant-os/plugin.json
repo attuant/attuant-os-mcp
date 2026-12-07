@@ -14,6 +14,6 @@
     "name": "Attuant",
     "url": "https://attuant.com"
   },
-  "homepage": "https://hub.attuant.com/boards/integrations/mcp",
+  "homepage": "https://hub.attuant.com/integrations/mcp",
   "repository": "https://github.com/attuant/attuant-os-mcp"
 }
